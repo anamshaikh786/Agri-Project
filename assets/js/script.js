@@ -52,7 +52,7 @@ function registerFarmer(event) {
     farmers.push({name, email, password});
     localStorage.setItem("demoFarmers", JSON.stringify(farmers));
 
-    alert("Demo registration successful!");
+    alert("User registration successful!");
     window.location.href = "login.html";
 }
 
@@ -75,7 +75,7 @@ function loginFarmer(event) {
         localStorage.setItem("demoUser", farmer.name);
         window.location.href = "dashboard.html";
     } else {
-        alert("Invalid demo login details. Please register first.");
+        alert("Invalid User login details. Please register first.");
     }
 }
 
