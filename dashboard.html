@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Farmer Dashboard</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+<a class="logo" href="index.html">🌱 Agri Information Portal</a>
+<a href="index.html">Home</a>
+<button class="login-btn" onclick="logout()">Logout</button>
+</header>
+
+<section class="page-banner">
+<h1 id="welcome">Welcome Farmer!</h1>
+<p>Your agricultural information dashboard.</p>
+</section>
+
+<section class="content">
+<div class="info-grid">
+<a href="crops.html" class="info-card">
+<h3>🌱 Crop Information</h3>
+<p>Explore cultivation guides.</p>
+</a>
+
+<a href="weather.html" class="info-card">
+<h3>🌦️ Weather</h3>
+<p>View sample weather information.</p>
+</a>
+
+<a href="market-prices.html" class="info-card">
+<h3>📈 Market Prices</h3>
+<p>Explore sample market rates.</p>
+</a>
+
+<a href="schemes.html" class="info-card">
+<h3>🏛️ Schemes</h3>
+<p>Explore government schemes.</p>
+</a>
+
+<a href="community.html" class="info-card">
+<h3>👨‍🌾 Community</h3>
+<p>Share your farming knowledge.</p>
+</a>
+</div>
+</section>
+
+<script>
+const user = localStorage.getItem("demoUser");
+
+if (!user) {
+    window.location.href = "login.html";
+} else {
+    document.getElementById("welcome").textContent = "Welcome, " + user + "!";
+}
+
+function logout() {
+    localStorage.removeItem("demoUser");
+    window.location.href = "index.html";
+}
+</script>
+</body>
+</html>

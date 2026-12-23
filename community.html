@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Farmer Community</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+<a class="logo" href="index.html">🌱 Agri Information Portal</a>
+<a href="index.html">Home</a>
+<a href="login.html">Login</a>
+</header>
+
+<section class="page-banner">
+<h1>👨‍🌾 Farmer Community</h1>
+<p>Share experiences and learn from other farmers.</p>
+</section>
+
+<section class="content">
+
+<div class="form-container">
+<h2>Share Your Farming Experience</h2>
+
+<form onsubmit="addPost(event)">
+<textarea id="postText"
+placeholder="Write your question or farming experience..."
+required rows="5"></textarea>
+<button type="submit">Publish Post</button>
+</form>
+</div>
+
+<h2>Community Discussions</h2>
+<div class="info-grid" id="posts"></div>
+
+</section>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>

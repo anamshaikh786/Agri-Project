@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+<a class="logo" href="index.html">🌱 Agri Admin Panel</a>
+<a href="index.html">Visit Website</a>
+</header>
+
+<section class="page-banner">
+<h1>Admin Dashboard</h1>
+<p>Agri Information Portal Management</p>
+</section>
+
+<section class="content">
+
+<div class="info-grid">
+<div class="info-card">
+<h3>👨‍🌾 Farmers</h3>
+<h2 id="farmerCount">0</h2>
+</div>
+
+<div class="info-card">
+<h3>🌱 Crop Guides</h3>
+<h2>20</h2>
+</div>
+
+<div class="info-card">
+<h3>🏛️ Government Schemes</h3>
+<h2>15</h2>
+</div>
+
+<div class="info-card">
+<h3>💬 Community Posts</h3>
+<h2 id="postCount">0</h2>
+</div>
+</div>
+
+<h2 style="margin-top:35px">Portal Management</h2>
+
+<div class="info-grid">
+<a class="info-card" href="crops.html">
+<h3>Manage Crop Information</h3>
+<p>View crop information.</p>
+</a>
+
+<a class="info-card" href="schemes.html">
+<h3>Manage Schemes</h3>
+<p>View scheme information.</p>
+</a>
+
+<a class="info-card" href="community.html">
+<h3>Manage Community</h3>
+<p>View community posts.</p>
+</a>
+</div>
+
+</section>
+
+<script>
+const farmers = JSON.parse(
+    localStorage.getItem("demoFarmers") || "[]"
+);
+
+const posts = JSON.parse(
+    localStorage.getItem("communityPosts") || "[]"
+);
+
+document.getElementById("farmerCount").textContent = farmers.length;
+document.getElementById("postCount").textContent = posts.length;
+</script>
+
+</body>
+</html>

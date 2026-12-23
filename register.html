@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Farmer Registration</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+<a class="logo" href="index.html">🌱 Agri Information Portal</a>
+<a href="index.html">Home</a>
+<a href="login.html">Login</a>
+</header>
+
+<div class="form-container">
+<h2>Farmer Registration</h2>
+
+<form onsubmit="registerFarmer(event)">
+<input type="text" id="name" placeholder="Full Name" required>
+<input type="email" id="email" placeholder="Email Address" required>
+<input type="tel" id="phone" placeholder="Phone Number">
+<input type="text" id="village" placeholder="Village">
+<input type="text" id="district" placeholder="District">
+<input type="password" id="password" placeholder="Password (8 characters minimum)" minlength="8" required>
+
+<button type="submit">Register Now</button>
+</form>
+
+<p>Already registered? <a href="login.html">Login here</a></p>
+</div>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>

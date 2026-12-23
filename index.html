@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agri Information Portal</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">🌱 Agri Information Portal</a>
+
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+    <nav id="navMenu">
+        <a href="index.html" data-en="Home" data-mr="मुख्यपृष्ठ">Home</a>
+        <a href="crops.html" data-en="Crops" data-mr="पिके">Crops</a>
+        <a href="weather.html" data-en="Weather" data-mr="हवामान">Weather</a>
+        <a href="market-prices.html" data-en="Market Prices" data-mr="बाजारभाव">Market Prices</a>
+        <a href="schemes.html" data-en="Schemes" data-mr="योजना">Schemes</a>
+        <a href="community.html" data-en="Community" data-mr="समुदाय">Community</a>
+    </nav>
+
+    <div class="nav-actions">
+        <select id="languageSelect" onchange="changeLanguage(this.value)">
+            <option value="en">English</option>
+            <option value="mr">मराठी</option>
+        </select>
+        <a href="login.html" class="login-btn" data-en="Login" data-mr="लॉगिन">Login</a>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <span class="tag">🌾 Digital Agriculture Platform</span>
+        <h1 data-en="Empowering Farmers Through Information"
+            data-mr="माहितीद्वारे शेतकऱ्यांचे सक्षमीकरण">
+            Empowering Farmers Through Information
+        </h1>
+
+        <p data-en="Get crop information, weather updates, market prices and government schemes in one place."
+           data-mr="पीक माहिती, हवामान अंदाज, बाजारभाव आणि शासकीय योजनांची माहिती एकाच ठिकाणी मिळवा.">
+           Get crop information, weather updates, market prices and government schemes in one place.
+        </p>
+
+        <a href="#services" class="primary-btn"
+           data-en="Explore Services →"
+           data-mr="सेवा पहा →">Explore Services →</a>
+    </div>
+</section>
+
+<section class="stats">
+    <div><h2>20+</h2><p>Crop Guides</p></div>
+    <div><h2>15+</h2><p>Government Schemes</p></div>
+    <div><h2>10+</h2><p>Farming Guides</p></div>
+    <div><h2>2</h2><p>Languages</p></div>
+</section>
+
+<section class="services section" id="services">
+    <div class="section-heading">
+        <span>OUR SERVICES</span>
+        <h2 data-en="Explore Agricultural Information"
+            data-mr="कृषी माहिती एक्सप्लोर करा">
+            Explore Agricultural Information
+        </h2>
+        <p>Everything a farmer needs in one digital platform.</p>
+    </div>
+
+    <div class="service-grid">
+
+        <a href="crops.html" class="service-card">
+            <div class="service-icon">🌱</div>
+            <h3>Crop Information</h3>
+            <p>Learn about cultivation, soil, sowing and harvesting.</p>
+            <span class="card-link">Explore →</span>
+        </a>
+
+        <a href="weather.html" class="service-card">
+            <div class="service-icon">🌦️</div>
+            <h3>Weather Updates</h3>
+            <p>View weather information and rainfall forecasts.</p>
+            <span class="card-link">Explore →</span>
+        </a>
+
+        <a href="market-prices.html" class="service-card">
+            <div class="service-icon">📈</div>
+            <h3>Market Prices</h3>
+            <p>Explore agricultural commodity market prices.</p>
+            <span class="card-link">Explore →</span>
+        </a>
+
+        <a href="schemes.html" class="service-card">
+            <div class="service-icon">🏛️</div>
+            <h3>Government Schemes</h3>
+            <p>Discover agricultural schemes and subsidies.</p>
+            <span class="card-link">Explore →</span>
+        </a>
+
+        <a href="farming-help.html" class="service-card">
+            <div class="service-icon">🧪</div>
+            <h3>Fertilizers & Pest Control</h3>
+            <p>Learn about soil nutrients and crop protection.</p>
+            <span class="card-link">Explore →</span>
+        </a>
+
+        <a href="community.html" class="service-card">
+            <div class="service-icon">👨‍🌾</div>
+            <h3>Farmer Community</h3>
+            <p>Share farming knowledge and ask questions.</p>
+            <span class="card-link">Explore →</span>
+        </a>
+
+    </div>
+</section>
+
+<section class="cta">
+    <h2>Join Our Farmer Community</h2>
+    <p>Connect, learn and grow together.</p>
+    <a href="register.html" class="primary-btn">Register Now</a>
+</section>
+
+<footer>
+    <h3>🌱 Agri Information Portal</h3>
+    <p>Empowering Indian Farmers Through Digital Agriculture.</p>
+    <p>© 2026 Agri Information Portal. All rights reserved.</p>
+</footer>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
